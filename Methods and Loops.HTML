@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <body>
+         <h1> Methods and Loops in HTML </h1>
+         <p id="result"></p>
+         <script>
+            let currentDate = new Date;
+
+            for(let i = 1; i <= 5; i++) {
+                let num = Math.random() * 50;
+                let roundedNum = Math.floor(num);
+
+                document.getElementById("result").innerHTML += "Today's date is:" + currentDate + "<br>" + "Random Number is:" + num + "<br> <br>" + "Rounded Number is:" + roundedNum + "<br>";
+            }
+         </script>
+    </body>
+</html>
